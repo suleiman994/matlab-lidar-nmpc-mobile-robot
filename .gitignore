@@ -1,0 +1,14 @@
+*.asv
+*.m~
+*.autosave
+.DS_Store
+Thumbs.db
+
+slprj/
+codegen/
+*.mex*
+*.mat
+
+results/*.fig
+results/*.avi
+results/*.mp4
